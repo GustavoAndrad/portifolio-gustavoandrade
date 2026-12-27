@@ -335,7 +335,7 @@
       },
       "technologies": ["Landing Page", "UX/UI", "Graphic Computation"],
       "repo": "",
-      "deploy": "",
+      "deploy": "https://desvairadas.vercel.app/",
       "image": "desvairadas.png",
       "type": "solo",
       "media": [
