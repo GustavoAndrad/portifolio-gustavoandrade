@@ -87,6 +87,7 @@
       "items": [
         { "label": "React",        "logo": "https://cdn.simpleicons.org/react/61DAFB" },
         { "label": "React Native", "logo": "https://cdn.simpleicons.org/react/61DAFB" },
+        { "label": "Flutter",      "logo": "https://cdn.simpleicons.org/flutter/02569B" },
         { "label": "Node.js",      "logo": "https://cdn.simpleicons.org/nodedotjs/5FA04E" },
         { "label": "Express",      "logo": "https://cdn.simpleicons.org/express/000000/ffffff" },
         { "label": "FastAPI",      "logo": "https://cdn.simpleicons.org/fastapi/009688" },
@@ -112,6 +113,7 @@
         { "label": "Machine Learning", "logo": "https://cdn.simpleicons.org/scikitlearn/F7931E" },
         { "label": { "pt": "IA Generativa", "en": "Generative AI" }, "logo": "https://cdn.simpleicons.org/huggingface/FFD21E" },
         { "label": "LangChain", "logo": "https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" },
+        { "label": "n8n",       "logo": "https://cdn.simpleicons.org/n8n/EA4B71" },
         { "label": "Langfuse",  "logo": "" }
       ]
     }
