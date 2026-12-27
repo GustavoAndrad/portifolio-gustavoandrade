@@ -438,7 +438,7 @@
       },
       "technologies": ["React", "Vue"],
       "repo": "",
-      "deploy": "https://www.cs-cefetrj.com.br/",
+      "deploy": "https://site-capitulo-cs.vercel.app//",
       "image": "site-cs.png",
       "type": "coop",
       "media": [
