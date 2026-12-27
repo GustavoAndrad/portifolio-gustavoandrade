@@ -322,22 +322,22 @@
       "documentation": "https://github.com/J-cavadinha/Sonia-HackatONS"
     },
     {
-      "name": "Rio de Impacto",
+      "name": "Desvairadas",
       "resume": {
-        "pt": "Plataforma da rede de apoio a Negócios de Impacto Socioambiental do RJ",
-        "en": "Platform for Rio de Janeiro's social impact business network"
+        "pt": "Landing page de um clube de leitura de mulheres que leem mulheres",
+        "en": "Landing page for a book club of women who read women"
       },
       "description": {
-        "pt": "Portal da Rede Rio de Impacto, iniciativa criada em 2016 que reúne instituições dinamizadoras do ecossistema de Negócios de Impacto Socioambiental (NIS) do estado do Rio de Janeiro, como UFRJ, UERJ, COPPE, Sebrae e FAPERJ. A plataforma conecta os atores do ecossistema e reúne diretórios de instituições e pessoas, cadastro de dinamizadoras e negócios de impacto, notícias sobre editais, financiamentos e prêmios, biblioteca com publicações, podcasts e seminários, trilhas formativas, agenda de eventos e o Observatório. Minha atuação no projeto foi na análise de requisitos: levantamento das necessidades junto aos stakeholders, definição das funcionalidades, modelagem dos fluxos de cadastro e organização das informações que orientaram o desenvolvimento da plataforma.",
-        "en": "Portal of the Rio de Impacto Network, an initiative created in 2016 that brings together the support institutions of Rio de Janeiro's Social and Environmental Impact Business ecosystem, such as UFRJ, UERJ, COPPE, Sebrae and FAPERJ. The platform connects ecosystem players and offers directories of institutions and people, registration for support organizations and impact businesses, news about calls, funding and awards, a library of publications, podcasts and seminars, training tracks, an events calendar and the Observatory. My role was requirements analysis: gathering needs with stakeholders, defining features, modeling registration flows and organizing the information that guided the platform's development."
+        "pt": "Landing page do Desvairadas, um clube de leitura de mulheres que leem mulheres. A página apresenta o clube, a origem do nome, quem faz, as leituras e a comunidade, e conduz a visitante até a entrada no clube. A identidade visual parte da romã: a fruta ilustrada domina a abertura, com sementes espalhadas pelo fundo vermelho-escuro e uma semente acesa que serve de convite para entrar. O título em letra manuscrita e a contagem de dias para a primeira leitura completam a abertura.",
+        "en": "Landing page for Desvairadas, a book club of women who read women. The page introduces the club, the origin of its name, the people behind it, the readings and the community, and leads visitors to join. The visual identity is built around the pomegranate: the illustrated fruit dominates the opening screen, with seeds scattered over a dark red background and one glowing seed that serves as the invitation to enter. A handwritten title and a countdown to the first reading complete the opening."
       },
-      "technologies": ["Análise de Requisitos", "Engenharia de Software", "UX/UI", "Design Thinking", "Gestão de Projetos"],
+      "technologies": ["Landing Page", "UX/UI", "Graphic Computation"],
       "repo": "",
-      "deploy": "https://riodeimpacto.com.br/",
-      "image": "rio-de-impacto.png",
-      "type": "coop",
+      "deploy": "",
+      "image": "desvairadas.png",
+      "type": "solo",
       "media": [
-        { "link": "", "type": "image", "description": { "pt": "Página inicial da plataforma Rio de Impacto com acesso aos diretórios, notícias, biblioteca e Observatório.", "en": "Rio de Impacto home page with access to directories, news, library and the Observatory." } }
+        { "link": "", "type": "image", "description": { "pt": "Abertura da landing page do Desvairadas, com a romã ilustrada e a semente acesa.", "en": "Opening screen of the Desvairadas landing page, with the illustrated pomegranate and the glowing seed." } }
       ],
       "documentation": ""
     },
@@ -361,6 +361,26 @@
         { "link": "", "type": "image", "description": { "pt": "Assistente de IA respondendo perguntas sobre as finanças do usuário.", "en": "AI assistant answering questions about the user's finances." } }
       ],
       "documentation": "https://github.com/GustavoAndrad/cartuga/tree/main/docs"
+    },
+    {
+      "name": "Rio de Impacto",
+      "resume": {
+        "pt": "Plataforma da rede de apoio a Negócios de Impacto Socioambiental do RJ",
+        "en": "Platform for Rio de Janeiro's social impact business network"
+      },
+      "description": {
+        "pt": "Portal da Rede Rio de Impacto, iniciativa criada em 2016 que reúne instituições dinamizadoras do ecossistema de Negócios de Impacto Socioambiental (NIS) do estado do Rio de Janeiro, como UFRJ, UERJ, COPPE, Sebrae e FAPERJ. A plataforma conecta os atores do ecossistema e reúne diretórios de instituições e pessoas, cadastro de dinamizadoras e negócios de impacto, notícias sobre editais, financiamentos e prêmios, biblioteca com publicações, podcasts e seminários, trilhas formativas, agenda de eventos e o Observatório. Minha atuação no projeto foi na análise de requisitos: levantamento das necessidades junto aos stakeholders, definição das funcionalidades, modelagem dos fluxos de cadastro e organização das informações que orientaram o desenvolvimento da plataforma.",
+        "en": "Portal of the Rio de Impacto Network, an initiative created in 2016 that brings together the support institutions of Rio de Janeiro's Social and Environmental Impact Business ecosystem, such as UFRJ, UERJ, COPPE, Sebrae and FAPERJ. The platform connects ecosystem players and offers directories of institutions and people, registration for support organizations and impact businesses, news about calls, funding and awards, a library of publications, podcasts and seminars, training tracks, an events calendar and the Observatory. My role was requirements analysis: gathering needs with stakeholders, defining features, modeling registration flows and organizing the information that guided the platform's development."
+      },
+      "technologies": ["Análise de Requisitos", "Engenharia de Software", "UX/UI", "Design Thinking", "Gestão de Projetos"],
+      "repo": "",
+      "deploy": "https://riodeimpacto.com.br/",
+      "image": "rio-de-impacto.png",
+      "type": "coop",
+      "media": [
+        { "link": "", "type": "image", "description": { "pt": "Página inicial da plataforma Rio de Impacto com acesso aos diretórios, notícias, biblioteca e Observatório.", "en": "Rio de Impacto home page with access to directories, news, library and the Observatory." } }
+      ],
+      "documentation": ""
     },
     {
       "name": "MonIoT Ambiental",
